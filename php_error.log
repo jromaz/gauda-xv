@@ -1,0 +1,51 @@
+[16-Sep-2025 13:25:03 Europe/Berlin] RSVP HIT 2025-09-16 13:25:03
+[16-Sep-2025 13:25:03 Europe/Berlin] POST keys: name,guests,details,attendees
+[16-Sep-2025 13:25:03 Europe/Berlin] name=Jose guests=2 detailsLen=6 attendeesLen=135
+[16-Sep-2025 13:25:03 Europe/Berlin] Insert confirmations OK id=5
+[16-Sep-2025 13:25:03 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:33:53 Europe/Berlin] RSVP HIT 2025-09-16 13:33:53
+[16-Sep-2025 13:33:53 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:33:53 Europe/Berlin] name=Huguito Rearte guests=2 detailsLen=15 attendeesLen=136
+[16-Sep-2025 13:33:53 Europe/Berlin] Insert confirmations OK id=6
+[16-Sep-2025 13:33:53 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:37:53 Europe/Berlin] RSVP HIT 2025-09-16 13:37:53
+[16-Sep-2025 13:37:53 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:37:53 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:37:53 Europe/Berlin] Insert confirmations OK id=7
+[16-Sep-2025 13:37:53 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:37:54 Europe/Berlin] RSVP HIT 2025-09-16 13:37:54
+[16-Sep-2025 13:37:54 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:37:54 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:37:54 Europe/Berlin] Insert confirmations OK id=8
+[16-Sep-2025 13:37:54 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:37:54 Europe/Berlin] RSVP HIT 2025-09-16 13:37:54
+[16-Sep-2025 13:37:54 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:37:54 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:37:54 Europe/Berlin] Insert confirmations OK id=9
+[16-Sep-2025 13:37:54 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:37:54 Europe/Berlin] RSVP HIT 2025-09-16 13:37:54
+[16-Sep-2025 13:37:54 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:37:54 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:37:54 Europe/Berlin] Insert confirmations OK id=10
+[16-Sep-2025 13:37:54 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:37:54 Europe/Berlin] RSVP HIT 2025-09-16 13:37:54
+[16-Sep-2025 13:37:54 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:37:54 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:37:54 Europe/Berlin] Insert confirmations OK id=11
+[16-Sep-2025 13:37:54 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:37:55 Europe/Berlin] RSVP HIT 2025-09-16 13:37:55
+[16-Sep-2025 13:37:55 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:37:55 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:37:55 Europe/Berlin] Insert confirmations OK id=12
+[16-Sep-2025 13:37:55 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:40:00 Europe/Berlin] RSVP HIT 2025-09-16 13:40:00
+[16-Sep-2025 13:40:00 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:40:00 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:40:00 Europe/Berlin] Insert confirmations OK id=13
+[16-Sep-2025 13:40:00 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[16-Sep-2025 13:56:46 Europe/Berlin] RSVP HIT 2025-09-16 13:56:46
+[16-Sep-2025 13:56:46 Europe/Berlin] POST keys: name,guests,details,attendee_name,diet,alergias,kid,attendees
+[16-Sep-2025 13:56:46 Europe/Berlin] name=Huguito Reate guests=2 detailsLen=11 attendeesLen=130
+[16-Sep-2025 13:56:46 Europe/Berlin] Insert confirmations OK id=14
+[16-Sep-2025 13:56:46 Europe/Berlin] EXCEPTION: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'confirmation_id' in 'field list'
+[04-Nov-2025 04:07:51 Europe/Berlin] RSVP HIT 2025-11-04 04:07:51

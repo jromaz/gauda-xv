@@ -1,0 +1,214 @@
+/* ===== Alias/CBU Container ===== */
+.alias-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    margin: 16px 0;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    border: 1px solid #f1e7ee;
+}
+
+.alias-display {
+    font-family: 'Courier New', monospace;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #f07496;
+    padding: 14px 20px;
+    background: #fff;
+    border: 2px dashed #ffa7bc;
+    border-radius: 12px;
+    text-align: center;
+    letter-spacing: 1px;
+    user-select: all;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.alias-display:hover {
+    transform: scale(1.02);
+    border-color: #ff6b8f;
+    box-shadow: 0 4px 12px rgba(255, 107, 143, 0.2);
+}
+
+@media (min-width: 540px) {
+    .alias-container {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+/* ===== Carrusel Galería ===== */
+.carousel-wrapper {
+    position: relative;
+    max-width: 100%;
+    margin: 16px 0;
+    padding: 0;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 8px 4px 24px 4px;
+    scroll-snap-type: x mandatory;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-item {
+    position: relative;
+    flex: 0 0 auto;
+    width: 320px;
+    height: 380px;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #f5f5f5;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .1);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    scroll-snap-align: start;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.carousel-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,
+            rgba(0, 0, 0, 0) 40%,
+            rgba(0, 0, 0, 0.5) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.carousel-item:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .18);
+    z-index: 2;
+}
+
+.carousel-item:hover img {
+    transform: scale(1.1);
+}
+
+.carousel-item:hover .carousel-overlay {
+    opacity: 1;
+}
+
+/* Botones de navegación */
+.carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(0, 0, 0, .08);
+    color: #f07496;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.carousel-nav:hover {
+    background: #fff;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .2);
+    color: #ff6b8f;
+}
+
+.carousel-nav:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+.carousel-prev {
+    left: -12px;
+}
+
+.carousel-next {
+    right: -12px;
+}
+
+/* Indicadores (dots) */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.carousel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(227, 140, 171, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    padding: 0;
+}
+
+.carousel-dot.active {
+    width: 24px;
+    border-radius: 4px;
+    background: #e38cab;
+}
+
+.carousel-dot:hover {
+    background: rgba(227, 140, 171, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .carousel-item {
+        width: 280px;
+        height: 340px;
+    }
+
+    .carousel-nav {
+        width: 40px;
+        height: 40px;
+    }
+
+    .carousel-prev {
+        left: 4px;
+    }
+
+    .carousel-next {
+        right: 4px;
+    }
+}
+
+@media (max-width: 540px) {
+    .carousel-item {
+        width: 240px;
+        height: 300px;
+    }
+
+    .carousel-track {
+        gap: 12px;
+    }
+}
