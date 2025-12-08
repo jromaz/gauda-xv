@@ -52,7 +52,6 @@
     <div class="modal__dialog">
       <button class="modal__close" aria-label="Cerrar" onclick="closeWelcomeModal()">×</button>
       <div class="modal__body text-center">
-        <img src="assets/corona.png" class="wm-crown" alt="" aria-hidden="true">
         <p class="wm-overline">Bienvenidos a la invitación de</p>
         <h2 id="welcome-title" class="wm-title">Guadalupe</h2>
         <p class="wm-sub">La música de fondo es parte de la experiencia</p>
@@ -97,7 +96,7 @@
       <ul class="meta">
         
         <li><strong>Fecha:</strong> Jueves, 18 de Diciembre de 2025</li>
-        <li><strong>Hora:</strong> 21:30 hs</li>
+        <li><strong>Hora:</strong> 22:00 hs</li>
       </ul>
     </section>
 
@@ -121,6 +120,22 @@
 
     <!-- ===== Confirmar asistencia ===== -->
      <?php include __DIR__ . '/rsvp_widget.php'; ?>
+    
+    <!-- ===== Dress Code ===== -->
+    <section class="card">
+      <lord-icon
+          src="https://cdn.lordicon.com/dapbpshn.json"
+          trigger="loop"
+          delay="2000"
+          colors="primary:#e38cab,secondary:#ffd8e5">
+      </lord-icon>
+      <div class="card-head">
+        <h2 class="card-title">Dress Code</h2>
+      </div>
+      <p class="note">Queremos que Guada brille como nunca en su noche especial. Por eso, te pedimos con cariño que evites usar azul y rosado.</p>
+      <p class="note">
+        Así ella será la única en deslumbrar con esos tonos mágicos.</p>
+    </section>
     
     <!-- ===== Itinerario ===== -->
     <section class="card">
@@ -203,7 +218,7 @@
       <div class="alias-container-clean">
         <div class="alias-magic" id="aliasText">Guadaaad.s</div>
         <div style="margin-top:10px">
-            <button class="btn btn-ghost" type="button" onclick="copyAlias()">
+            <button class="btn" type="button" onclick="copyAlias()">
             <span id="copyBtnText">Copiar alias</span>
             </button>
         </div>
