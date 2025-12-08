@@ -130,7 +130,7 @@ function copyAlias() {
     navigator.clipboard.writeText(text).then(() => {
       // Success feedback
       copyBtn.textContent = '✓ Copiado!';
-      copyBtn.parentElement.style.background = 'linear-gradient(135deg, #4ade80, #22c55e)';
+      copyBtn.parentElement.style.background = 'linear-gradient(135deg, #ffffff, #ffe3ec, #e2e8f0)';
 
       setTimeout(() => {
         copyBtn.textContent = 'Copiar alias';
@@ -154,7 +154,7 @@ function fallbackCopy(text, btn) {
   try {
     document.execCommand('copy');
     btn.textContent = '✓ Copiado!';
-    btn.parentElement.style.background = 'linear-gradient(135deg, #4ade80, #22c55e)';
+    btn.parentElement.style.background = 'linear-gradient(135deg, #ffffff, #ffe3ec, #e2e8f0)';
     setTimeout(() => {
       btn.textContent = 'Copiar alias';
       btn.parentElement.style.background = '';
@@ -397,7 +397,7 @@ function openMapsApp() {
   const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
 
   const options = [
-    { name: 'Google Maps', url: `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}&travelmode=driving` },
+    { name: 'Google Maps', url: `https://maps.app.goo.gl/bN95tUvJfPpCJo868` },
     { name: 'Waze', url: `https://waze.com/ul?ll=${lat},${lng}&navigate=yes` }
   ];
   if (isIOS) options.unshift({ name: 'Apple Maps', url: `https://maps.apple.com/?daddr=${lat},${lng}&dirflg=d` });

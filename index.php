@@ -35,13 +35,7 @@
       
       <h1 class="brand-title">Guadalupe</h1>
       <p class="brand-sub">
-        <span class="icon crown" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 7l3.5 3 3.5-4 3.5 4L17 7l4 4-2 7H5L3 11z" fill="currentColor" opacity=".9"/></svg>
-        </span>
         Mis XV Años
-        <span class="icon crown" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 7l3.5 3 3.5-4 3.5 4L17 7l4 4-2 7H5L3 11z" fill="currentColor" opacity=".9"/></svg>
-        </span>
       </p>
     </div>
 
@@ -99,7 +93,7 @@
           delay="2500"
           colors="primary:#e38cab,secondary:#ffd8e5">
         </lord-icon>
-      <div class="card-head"><h2 class="card-title">Cuándo</h2></div>
+
       <ul class="meta">
         
         <li><strong>Fecha:</strong> Jueves, 18 de Diciembre de 2025</li>
@@ -115,7 +109,7 @@
     delay="2500"
     colors="primary:#e38cab,secondary:#ffd8e5">
 </lord-icon>
-      <div class="card-head"><h2 class="card-title">Dónde</h2></div>
+
       <ul class="meta">
         <li><strong>Lugar:</strong> Le Park</li>
         <li><strong>Dirección:</strong> La Rioja, Argentina</li>
@@ -130,36 +124,89 @@
     
     <!-- ===== Itinerario ===== -->
     <section class="card">
-        <lord-icon
-          src="https://cdn.lordicon.com/puvaffet.json"
-          trigger="loop"
-          delay="2600"
-          colors="primary:#e38cab,secondary:#ffd8e5">
-        </lord-icon>
-      <div class="card-head"><h2 class="card-title">Itinerario</h2></div>
-      <ul class="timeline">
-        <li><span>21:30</span> Recepción</li>
-        <li><span>22:30</span> Cena</li>
-        <li><span>23:30</span> Brindis y Baile</li>
-      </ul>
+
+      <div class="card-head"><h2 class="card-title">Momentos Especiales</h2></div>
+      <div class="timeline">
+        
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Recepción</span>
+          </summary>
+          <div class="timeline-description">
+            El comienzo de una noche mágica. Risas, reencuentros y delicias para compartir mientras esperamos la gran entrada.
+          </div>
+        </details>
+
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Cena</span>
+          </summary>
+          <div class="timeline-description">
+            Platos exquisitos pensados para disfrutar de una velada inolvidable en buena compañía.
+          </div>
+        </details>
+
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Brindis y Baile</span>
+          </summary>
+          <div class="timeline-description">
+             Alzamos las copas por los sueños y abrimos la pista para celebrar la vida.
+          </div>
+        </details>
+        
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Sorpresa</span>
+          </summary>
+          <div class="timeline-description">
+             Un momento inesperado y lleno de emoción que guardaremos en el corazón.
+          </div>
+        </details>
+
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Animación y Cotillón</span>
+          </summary>
+          <div class="timeline-description">
+             ¡Que explote la fiesta! Color, música y alegría para divertirnos como nunca.
+          </div>
+        </details>
+
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Candy Bar</span>
+          </summary>
+          <div class="timeline-description">
+             Un rincón dulce para recargar energías.
+          </div>
+        </details>
+
+        <details class="timeline-item">
+          <summary class="timeline-summary">
+            <span class="timeline-title">Video Fin de Fiesta</span>
+          </summary>
+          <div class="timeline-description">
+             El broche de oro, reviviendo los mejores instantes de esta noche única antes de despedirnos.
+          </div>
+        </details>
+
+      </div>
     </section>
 
     <!-- ===== Regalos ===== -->
     <section class="card">
-      <lord-icon
-        src="https://cdn.lordicon.com/vihyezfv.json"
-        trigger="loop"
-        delay="2500"
-        colors="primary:#e38cab,secondary:#ffd8e5">
-      </lord-icon>
+
       <div class="card-head"><h2 class="card-title">Regalos</h2></div>
       <p class="note">Si querés regalarme algo podes hacerlo a este alias:</p>
       
-      <div class="alias-container">
-        <div class="alias-display" id="aliasText">Guadaaad.s</div>
-        <button class="btn btn-ghost" type="button" onclick="copyAlias()">
-          <span id="copyBtnText">Copiar alias</span>
-        </button>
+      <div class="alias-container-clean">
+        <div class="alias-magic" id="aliasText">Guadaaad.s</div>
+        <div style="margin-top:10px">
+            <button class="btn btn-ghost" type="button" onclick="copyAlias()">
+            <span id="copyBtnText">Copiar alias</span>
+            </button>
+        </div>
       </div>
       
       <p class="note" style="margin-top: 12px; font-size: 0.9rem">
@@ -168,14 +215,10 @@
     </section>
 
     <!-- ===== Galería ===== -->
-    <section class="card">
-      <lord-icon
-        src="https://cdn.lordicon.com/wfadduyp.json"
-        trigger="loop"
-        delay="2700"
-        colors="primary:#e38cab,secondary:#ffd8e5">
-      </lord-icon>
-      <div class="card-head"><h2 class="card-title">Galería</h2></div>
+    <section class="card gallery-card">
+      <div class="card-head"><h2 class="card-title">Book of Memories
+        
+      </h2></div>
       <div class="carousel-wrapper">
         <button class="carousel-nav carousel-prev" onclick="scrollCarousel(-1)" aria-label="Anterior">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -236,7 +279,7 @@
       <div class="carousel-dots" id="carouselDots"></div>
     </section>
 
-    <footer class="site-footer"><p>onevite · ©2025</p></footer>
+    <footer class="site-footer"><p>Guada XV</p></footer>
   </main>
 
   <!-- ========= MODAL MAPA ========= -->

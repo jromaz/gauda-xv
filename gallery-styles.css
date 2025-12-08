@@ -40,7 +40,7 @@
     }
 }
 
-/* ===== Carrusel Galería ===== */
+/* ===== Carrusel Galería - Estilo Apple ===== */
 .carousel-wrapper {
     position: relative;
     max-width: 100%;
@@ -50,13 +50,13 @@
 
 .carousel-track {
     display: flex;
-    gap: 16px;
+    gap: 20px;
     overflow-x: auto;
     overflow-y: hidden;
     scroll-behavior: smooth;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
-    padding: 8px 4px 24px 4px;
+    padding: 12px 8px 28px 8px;
     scroll-snap-type: x mandatory;
 }
 
@@ -67,130 +67,151 @@
 .carousel-item {
     position: relative;
     flex: 0 0 auto;
-    width: 320px;
+    width: 280px;
     height: 380px;
-    border-radius: 18px;
+    border-radius: 20px;
     overflow: hidden;
     cursor: pointer;
-    background: #f5f5f5;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, .1);
-    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
-        box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    scroll-snap-align: start;
+    background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .08),
+        0 1px 3px rgba(0, 0, 0, .05);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    scroll-snap-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
 }
 
 .carousel-item img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
     display: block;
-    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 0.3s ease;
 }
 
 .carousel-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg,
-            rgba(0, 0, 0, 0) 40%,
-            rgba(0, 0, 0, 0.5) 100%);
+    background: radial-gradient(circle at center,
+            transparent 40%,
+            rgba(0, 0, 0, 0.02) 100%);
     opacity: 0;
-    transition: opacity 0.3s ease;
+    transition: opacity 0.4s ease;
     pointer-events: none;
 }
 
 .carousel-item:hover {
-    transform: translateY(-8px) scale(1.03);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, .18);
+    transform: translateY(-12px) scale(1.04);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .12),
+        0 8px 16px rgba(0, 0, 0, .08);
     z-index: 2;
 }
 
 .carousel-item:hover img {
-    transform: scale(1.1);
+    transform: scale(1.05);
+    filter: brightness(1.05);
 }
 
 .carousel-item:hover .carousel-overlay {
     opacity: 1;
 }
 
-/* Botones de navegación */
+.carousel-item:active {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* Botones de navegación - Estilo Apple */
 .carousel-nav {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     background: rgba(255, 255, 255, 0.95);
-    border: 1px solid rgba(0, 0, 0, .08);
-    color: #f07496;
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 0.5px solid rgba(0, 0, 0, .04);
+    color: #e38cab;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
-    transition: all 0.3s ease;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .1),
+        0 2px 4px rgba(0, 0, 0, .06);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: 10;
+    opacity: 0.92;
 }
 
 .carousel-nav:hover {
-    background: #fff;
-    transform: translateY(-50%) scale(1.1);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, .2);
+    background: rgba(255, 255, 255, 1);
+    transform: translateY(-50%) scale(1.08);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .14),
+        0 4px 8px rgba(0, 0, 0, .08);
     color: #ff6b8f;
+    opacity: 1;
 }
 
 .carousel-nav:active {
-    transform: translateY(-50%) scale(0.95);
+    transform: translateY(-50%) scale(0.96);
 }
 
 .carousel-prev {
-    left: -12px;
+    left: -8px;
 }
 
 .carousel-next {
-    right: -12px;
+    right: -8px;
 }
 
-/* Indicadores (dots) */
+/* Indicadores (dots) - Estilo Apple */
 .carousel-dots {
     display: flex;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
     margin-top: 16px;
 }
 
 .carousel-dot {
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
     border-radius: 50%;
-    background: rgba(227, 140, 171, 0.3);
+    background: rgba(227, 140, 171, 0.25);
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     border: none;
     padding: 0;
 }
 
 .carousel-dot.active {
-    width: 24px;
-    border-radius: 4px;
+    width: 28px;
+    border-radius: 3px;
     background: #e38cab;
+    box-shadow: 0 2px 8px rgba(227, 140, 171, 0.3);
 }
 
-.carousel-dot:hover {
-    background: rgba(227, 140, 171, 0.6);
+.carousel-dot:hover:not(.active) {
+    background: rgba(227, 140, 171, 0.5);
+    transform: scale(1.2);
 }
 
 /* Responsive */
 @media (max-width: 768px) {
     .carousel-item {
-        width: 280px;
-        height: 340px;
+        width: 260px;
+        height: 350px;
+        padding: 10px;
     }
 
     .carousel-nav {
-        width: 40px;
-        height: 40px;
+        width: 38px;
+        height: 38px;
     }
 
     .carousel-prev {
@@ -204,11 +225,12 @@
 
 @media (max-width: 540px) {
     .carousel-item {
-        width: 240px;
+        width: 220px;
         height: 300px;
+        padding: 8px;
     }
 
     .carousel-track {
-        gap: 12px;
+        gap: 14px;
     }
 }

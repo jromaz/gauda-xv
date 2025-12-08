@@ -4,24 +4,24 @@
 
   <form id="rsvpForm" onsubmit="return RSVP_submit(event)" class="form-row">
     <div class="form-row" style="display:flex;gap:10px;flex-wrap:wrap">
-      <label class="form-label" for="rsvp_mode">Tipo</label>
+      <label class="form-label" for="rsvp_mode">¿Venís solo o en grupo?</label>
       <select id="rsvp_mode" class="form-input" style="max-width:220px">
         <option value="single">Persona</option>
         <option value="family">Grupo familiar</option>
       </select>
     </div>
 
-    <label class="form-label" for="rsvp_name">Nombre y apellido</label>
+    <label class="form-label" for="rsvp_name">Tu Nombre Completo</label>
     <input id="rsvp_name" class="form-input" placeholder="Ej.: María Gómez" required>
 
-    <label class="form-label" for="rsvp_message">Dejale un saludo a Guadalupe 💖</label>
+    <label class="form-label" for="rsvp_message">Dedicale unas palabras a Guada</label>
     <p class="note" style="margin: -4px 0 8px; color: #6b7280; font-size: 0.9rem; font-style: italic;">
       "Las palabras sinceras llenan el corazón. Expresá lo que sentís, será un regalo inolvidable."
     </p>
     <textarea id="rsvp_message" class="form-input" rows="3" placeholder="Escribí tu mensaje para Guada..." style="resize: vertical; min-height: 80px;"></textarea>
 
     <div id="rsvp_single_box">
-      <label class="form-label" for="rsvp_guests">Acompañantes</label>
+      <label class="form-label" for="rsvp_guests">¿Quiénes van con vos?</label>
       <select id="rsvp_guests" class="form-input">
         <option value="0">Solo yo</option>
         <option value="1">+1</option><option value="2">+2</option>
@@ -32,11 +32,11 @@
     <div id="rsvp_family_box" style="display:none">
       <div class="form-label">Miembros del grupo (además de vos)</div>
       <div id="family_list" class="form-row" style="display:grid;gap:8px"></div>
-      <button class="btn-ghost" type="button" onclick="RSVP_addMember()">➕ Agregar integrante</button>
+      <button class="btn-ghost" type="button" onclick="RSVP_addMember()">+ Agregar integrante</button>
       <p class="note" style="margin:6px 0 0;color:#6b7280">Cada integrante cuenta como comensal; el titular se suma automáticamente.</p>
     </div>
 
-    <label class="form-label" for="rsvp_details">Detalles (alergias, apto celíaco, etc.)</label>
+    <label class="form-label" for="rsvp_details">Algo que debamos saber (dieta, alergias...)</label>
     <textarea id="rsvp_details" class="form-input" rows="3" placeholder="Opcional"></textarea>
 
     <input type="text" name="hpt" id="rsvp_hpt" style="display:none" tabindex="-1" autocomplete="off">

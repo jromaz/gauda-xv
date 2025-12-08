@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../assets"
+		},
+		{
+			"path": "../../db"
+		},
+		{
+			"path": "../../fonts"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../includes"
+		},
+		{
+			"path": "../../kingsguard_calligraphy"
+		}
+	]
+}
